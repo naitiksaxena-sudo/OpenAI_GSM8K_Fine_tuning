@@ -66,10 +66,6 @@ README.md                     This file
 
 Only code is stored here. Weights, checkpoints and datasets are on Hugging Face and Kaggle. The notebook is kept exactly as it was during the project and has not been cleaned up. Where its code, comments or output disagree with this README, this README is correct.
 
-## How this was built
-
-I built this with the help of an AI assistant (Claude), which wrote most of the code while I ran the experiments and learned how each stage works. I am now studying the underlying architecture and writing my own code, starting with a transformer built from scratch.
-
 ## Tools
 
 Python, PyTorch, Hugging Face (transformers, PEFT, TRL, datasets), Unsloth, bitsandbytes, scikit-learn, Kaggle notebooks
